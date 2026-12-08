@@ -15,8 +15,8 @@ new_row_loc = {'Name' : 'David', 'age' : 28, 'city' : 'San Francisco'}
 df.loc[len(df.index)] = new_row_loc
 
 # Adding new row to df for v3
-# new_row_loc = {'Name' : 'Eve', 'age' : 22, 'city' : 'Seattle'}
-#df.loc[len(df.index)] = new_row_loc
+new_row_loc = {'Name' : 'Eve', 'age' : 22, 'city' : 'Seattle'}
+df.loc[len(df.index)] = new_row_loc
 
 
 # ensure the data directory exists at the root level
